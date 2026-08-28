@@ -30,6 +30,7 @@ ShellRoot {
         Cliphist.refresh()
         Wallpapers.load()
         Updates.load()
+        Quickshell.execDetached(["python3", Quickshell.shellPath("scripts/keyboard_stats.py")])
     }
 
 
@@ -74,4 +75,3 @@ ShellRoot {
         onPressed: root.cyclePanelFamily()
     }
 }
-

@@ -19,8 +19,8 @@ Scope { // Scope
             "name": Translation.tr("Keybinds")
         },
         {
-            "icon": "experiment",
-            "name": Translation.tr("Elements")
+            "icon": "whatshot",
+            "name": Translation.tr("Keyboard heatmap")
         },
     ]
 
@@ -171,7 +171,7 @@ Scope { // Scope
                         }
 
                         CheatsheetKeybinds {}
-                        CheatsheetPeriodicTable {}
+                        KeyboardHeatmap {}
                     }
                 }
             }
