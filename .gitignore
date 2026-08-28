@@ -15,3 +15,5 @@ __pycache__/
 
 # Emacs auto backup file
 *~
+.marscode/deviceInfo.json
+.vscode/settings.json
